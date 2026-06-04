@@ -1,0 +1,19 @@
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+/home/pawel4449/.rbenv/versions/3.3.5/bin/ruby extconf.rb
+checking for rb_io_mode_t in ruby/io.h... no
+creating Makefile
+
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260604-19687-ahfubw sitelibdir\=./.gem.20260604-19687-ahfubw clean
+
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260604-19687-ahfubw sitelibdir\=./.gem.20260604-19687-ahfubw
+compiling stringio.c
+linking shared-object stringio.so
+
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260604-19687-ahfubw sitelibdir\=./.gem.20260604-19687-ahfubw install
+/usr/bin/install -c -m 0755 stringio.so ./.gem.20260604-19687-ahfubw
+
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/stringio-3.2.0/ext/stringio
+make DESTDIR\= sitearchdir\=./.gem.20260604-19687-ahfubw sitelibdir\=./.gem.20260604-19687-ahfubw clean

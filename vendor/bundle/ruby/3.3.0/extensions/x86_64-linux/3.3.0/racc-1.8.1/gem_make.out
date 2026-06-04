@@ -1,0 +1,18 @@
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+/home/pawel4449/.rbenv/versions/3.3.5/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260604-19687-80mqhe sitelibdir\=./.gem.20260604-19687-80mqhe clean
+
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260604-19687-80mqhe sitelibdir\=./.gem.20260604-19687-80mqhe
+compiling cparse.c
+linking shared-object racc/cparse.so
+
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260604-19687-80mqhe sitelibdir\=./.gem.20260604-19687-80mqhe install
+/usr/bin/install -c -m 0755 cparse.so ./.gem.20260604-19687-80mqhe/racc
+
+current directory: /home/pawel4449/repos/6r/odin-kittens/vendor/bundle/ruby/3.3.0/gems/racc-1.8.1/ext/racc/cparse
+make DESTDIR\= sitearchdir\=./.gem.20260604-19687-80mqhe sitelibdir\=./.gem.20260604-19687-80mqhe clean
